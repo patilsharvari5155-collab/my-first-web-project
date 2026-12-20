@@ -1,0 +1,24 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+  <head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Merry Christmas</title> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous"> </head> 
+    <body class="container text-center mt-5">
+       <h1 id="heading" class="display-3 text-danger mb-4">MERRY CHRISTMAS....</h1> 
+       <div class="mb-4"> 
+        <img src="./merry C 1.jpg" alt="Merry Christmas" id="image" class="img-fluid rounded shadow"> </div> 
+        <div class="btn-group" role="group"> 
+          <button id="chngtext" type="button" class="btn btn-primary">Change text</button> 
+          <button id="chngclr" type="button" class="btn btn-success">Change color</button> <button id="btnhide" type="button" class="btn btn-danger">Hide</button> <button id="btnshow" type="button" class="btn btn-secondary">Show</button> </div> </body> <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-
+MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"> 
+</script> 
+<script src="https://jquery.com" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> 
+<script src="https://code.jquery.com/jquery-4.1.0.slim.js" integrity="sha256-6w/CEvgOdLAScq/cX6aAPcu4TI/meM4SIre7DEaOdYo=" crossorigin="anonymous"></script> 
+<style></style> 
+<script> $(document).ready(function(){ $("#flip").click(function(){ $("#panel").slideUp("slow"); 
+
+}); $("#chngtext").click(function(){ $("#heading").text("JINGLE BELLS...!"); }); $("#chngclr").click(function(){ $("body").css("background-color", "blue"); }); $("#btnhide").mouseover(function(){ $("#image").hide(); }); $("#btnshow").click(function(){ $("#image").show(); }); }); </script> </html>
+
+
